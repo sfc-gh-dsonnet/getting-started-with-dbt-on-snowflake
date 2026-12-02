@@ -27,7 +27,5 @@ SHOW VIEWS IN DATABASE tasty_bytes_dbt_db
       WHERE "schema_name" != 'INFORMATION_SCHEMA'
       ORDER BY 1, 2;
 
-
-
 --------------------------------------------------------------
 --------------------------------------------------------------
